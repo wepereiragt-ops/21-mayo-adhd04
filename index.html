@@ -1,0 +1,160 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TypeScript Pro</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="site-header">
+            <a class="brand" href="index.html">
+                <img class="site-logo" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 256 256'%3E%3Crect width='256' height='256' fill='%232f74c0'/%3E%3Ctext x='50%' y='58%' font-family='Segoe UI, Arial, sans-serif' font-size='140' font-weight='700' fill='%23fff' text-anchor='middle' dominant-baseline='middle'%3ETS%3C/text%3E%3C/svg%3E" alt="TypeScript logo">
+                TypeScript Pro
+            </a>
+                        <nav class="site-nav">
+                <a href="index.html" class="nav-link active">Inicio</a>
+                <div class="dropdown">
+                    <button class="dropdown-trigger " aria-haspopup="true">
+                        Soluciones
+                        <svg class="chevron-icon" viewBox="0 0 20 20" fill="currentColor" width="16" height="16">
+                            <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" />
+                        </svg>
+                    </button>
+                    <div class="dropdown-content">
+                        <a href="solucion1.html" class="">Solución 1</a>
+                        <a href="solucion2.html" class="">Solución 2</a>
+                        <a href="solucion3.html" class="">Solución 3</a>
+                        <a href="solucion4.html" class="">Solución 4</a>
+                        <a href="solucion5.html" class="">Solución 5</a>
+                        <a href="solucion6.html" class="">Solución 6</a>
+                        <a href="solucion7.html" class="">Solución 7</a>
+                        <a href="solucion8.html" class="">Solución 8</a>
+                        <a href="solucion9.html" class="">Solución 9</a>
+                        <a href="solucion10.html" class="">Solución 10</a>
+                    </div>
+                </div>
+            </nav>
+        </header>
+        <div class="page-layout">
+            <aside class="toc-panel">
+                <div class="toc-header">Contenido</div>
+                <nav class="toc-nav">
+                    <a href="#que-es-typescript">¿Qué es TypeScript?</a>
+                    <a href="#ventajas">¿Qué ventajas ofrece TypeScript frente a JavaScript puro?</a>
+                    <a href="#instalar-vscode">¿Cómo se instala TypeScript en VS Code?</a>
+                    <a href="#compilar">¿Cómo se compila un archivo TypeScript para convertirlo a JavaScript?</a>
+                    <a href="#extension">¿Qué extensión de archivo se utiliza para los archivos TypeScript?</a>
+                    <a href="#tipo-dato">¿Cómo se define un tipo de dato en TypeScript?</a>
+                    <a href="#tipos-union">¿Qué son los tipos unión y cómo se declaran?</a>
+                    <a href="#tipo-literal">¿Qué es un tipo literal en TypeScript y para que se utiliza?</a>
+                    <a href="#enums">¿Qué son los tipos enumerados (Enums) y cómo se crean?</a>
+                    <a href="#tipo-alias">¿Cómo se define un tipo alias y cuándo es útil?</a>
+                    <a href="#funciones">¿Cómo se definen las funciones con tipos en TypeScript?</a>
+                    <a href="#parametros">¿Qué son los parámetros opcionales y los parámetros predeterminados en funciones?</a>
+                    <a href="#mejores-practicas">¿Cuáles son algunas mejores prácticas para escribir código limpio y mantenible en TypeScript?</a>
+                </nav>
+            </aside>
+        <main class="content-area">
+            <section class="content-panel animated">
+                <h2 id="que-es-typescript">¿Qué es TypeScript?</h2>
+        <p>TypeScript es un lenguaje de programación desarrollado por Microsoft que se basa en JavaScript. Es un superconjunto de JavaScript, lo que significa que cualquier código JavaScript válido también es válido en TypeScript. La principal característica de TypeScript es su sistema de tipos estáticos, que permite a los desarrolladores detectar errores de tipo durante el desarrollo, antes de ejecutar el código.</p>
+                <h2 id="ventajas">¿Qué ventajas ofrece TypeScript frente a JavaScript puro?</h2>
+        <p>TypeScript ofrece varias ventajas frente a JavaScript puro:</p>
+        <ul>
+            <li><strong>Sistema de tipos estáticos:</strong> Permite detectar errores de tipo durante el desarrollo, antes de ejecutar el código.</li>
+            <li><strong>Mejor experiencia de desarrollo:</strong> Proporciona autocompletado, refactorización y otras características que mejoran la productividad.</li>
+            <li><strong>Más mantenible:</strong> El código es más fácil de mantener y entender, especialmente en proyectos grandes.</li>
+            <li><strong>Compatibilidad con JavaScript:</strong> Cualquier código JavaScript válido también es válido en TypeScript, lo que facilita la adopción gradual.</li>
+            <li><strong>Soporte para programación orientada a objetos:</strong> TypeScript permite el uso de clases y herencia, lo que facilita la organización y reutilización del código.</li>
+            <li><strong>Mejor soporte para grandes proyectos:</strong> TypeScript proporciona herramientas y características que ayudan a gestionar y mantener proyectos de gran escala.</li>
+        </ul>
+        <h2 id="instalar-vscode">¿Cómo se instala TypeScript en VS Code?</h2>
+        <p>Para instalar TypeScript en Visual Studio Code, sigue estos pasos:</p>
+        <ol>
+            <li>Abre Visual Studio Code.</li>
+            <li>Abre la terminal integrada (puedes hacerlo con el atajo de teclado Ctrl + `).</li>
+            <li>Escribe el siguiente comando para instalar TypeScript globalmente:</li>
+            <pre><code>npm install -g typescript</code></pre>
+            <li>Una vez instalado, puedes verificar la instalación ejecutando:</li>
+            <pre><code>tsc --version</code></pre>
+        </ol>
+        <h2 id="compilar">¿Cómo se compila un archivo TypeScript para convertirlo a JavaScript?</h2>
+        <p>Para compilar un archivo TypeScript y convertirlo a JavaScript, puedes usar el comando <code>tsc</code> seguido del nombre del archivo TypeScript. Por ejemplo, si tienes un archivo llamado <code>app.ts</code>, puedes compilarlo ejecutando:</p>
+        <pre><code>tsc app.ts</code></pre>
+        <p>Esto generará un archivo JavaScript llamado <code>app.js</code> en el mismo directorio. También puedes configurar un archivo <code>tsconfig.json</code> para compilar múltiples archivos y establecer opciones de compilación personalizadas.</p>
+        <h2 id="extension">¿Qué extensión de archivo se utiliza para los archivos TypeScript?</h2>
+        <p>Los archivos TypeScript utilizan la extensión de archivo <code>.ts</code>.</p>
+        <h2 id="tipo-dato">¿Cómo se define un tipo de dato en TypeScript?</h2>
+        <p>En TypeScript, puedes definir tipos de datos utilizando la sintaxis <code>nombreVariable: tipo</code>. Por ejemplo:</p>
+        <pre><code>let nombre: string = "Juan";
+let edad: number = 25;
+let esEstudiante: boolean = true;</code></pre>
+        <p>En este ejemplo, se definen tres variables con sus respectivos tipos: <code>nombre</code> es una cadena de texto (<code>string</code>), <code>edad</code> es un número (<code>number</code>) y <code>esEstudiante</code> es un valor booleano (<code>boolean</code>).</p>
+        <h2 id="tipos-union">¿Qué son los tipos unión y cómo se declaran?</h2>
+        <p>Los tipos unión permiten definir una variable con más de un tipo posible. Se declaran utilizando el operador <code>|</code>. Por ejemplo:</p>
+        <pre><code>let mensaje: string | number = "Hola";
+mensaje = 42;</code></pre>
+        <p>En este ejemplo, la variable <code>mensaje</code> puede contener tanto una cadena de texto como un número.</p>
+        <h2 id="tipo-literal">¿Qué es un tipo literal en TypeScript y para que se utiliza?</h2>
+        <p>Un tipo literal en TypeScript es un tipo que toma un valor específico en lugar de un tipo de dato general. Se utiliza para definir variables que solo pueden tener un conjunto limitado de valores. Por ejemplo:</p>
+        <pre><code>let color: "rojo" | "verde" | "azul" = "rojo";
+color = "verde";</code></pre>
+        <p>En este ejemplo, la variable <code>color</code> solo puede contener uno de los tres valores literales: "rojo", "verde" o "azul".</p>
+        <h2 id="enums">¿Qué son los tipos enumerados (Enums) y cómo se crean?</h2>
+        <p>Los tipos enumerados (Enums) en TypeScript son una forma de definir un conjunto de valores constantes con nombres. Se crean utilizando la palabra clave <code>enum</code>. Por ejemplo:</p>
+        <pre><code>enum Color {
+    Rojo,
+    Verde,
+    Azul
+}</code></pre>
+        <p>En este ejemplo, se define un enum llamado <code>Color</code> con tres valores: <code>Rojo</code>, <code>Verde</code> y <code>Azul</code>.</p>
+        <h2 id="tipo-alias">¿Cómo se define un tipo alias y cuándo es útil?</h2>
+        <p>Un tipo alias en TypeScript es un nombre que se le asigna a un tipo de dato. Se define utilizando la palabra clave <code>type</code>. Por ejemplo:</p>
+        <pre><code>type Nombre = string;
+type Edad = number;</code></pre>
+        <p>En este ejemplo, se definen dos aliases: <code>Nombre</code> y <code>Edad</code>, que representan los tipos <code>string</code> y <code>number</code>, respectivamente.</p>
+        <p>Los tipos alias son útiles para mejorar la legibilidad del código y para reutilizar tipos complejos en diferentes partes de un programa.</p>
+        <h2 id="funciones">¿Cómo se definen las funciones con tipos en TypeScript?</h2>
+        <p>En TypeScript, puedes definir funciones con tipos especificando los tipos de los parámetros y el tipo de retorno. Por ejemplo:</p>
+        <pre><code>function sumar(a: number, b: number): number {
+    return a + b;
+}</code></pre>
+        <p>En este ejemplo, la función <code>sumar</code> toma dos parámetros de tipo <code>number</code> y devuelve un valor de tipo <code>number</code>.</p>
+        <p>También puedes definir funciones anónimas y asignarlas a variables con tipos. Por ejemplo:</p>
+        <pre><code>const multiplicar: (x: number, y: number) => number = (x, y) => {
+    return x * y;  
+}</code></pre>
+        <p>En este ejemplo, se define una función anónima que multiplica dos números y se asigna a la variable <code>multiplicar</code>, que tiene un tipo de función específico.</p>
+        <h2 id="parametros">¿Qué son los parámetros opcionales y los parámetros predeterminados en funciones?</h2>
+        <p>En TypeScript, los parámetros opcionales se definen utilizando el símbolo <code>?</code> después del nombre del parámetro. Esto indica que el parámetro no es obligatorio al llamar a la función. Por ejemplo:</p>
+        <pre><code>function saludar(nombre: string, saludo?: string): string {
+    if (saludo) {
+        return `${saludo}, ${nombre}!`;
+    } else {
+        return `Hola, ${nombre}!`;
+    }
+}</code></pre>
+        <p>En este ejemplo, el parámetro <code>saludo</code> es opcional. Si no se proporciona un saludo al llamar a la función, se utilizará un saludo predeterminado.</p>
+        <p>Los parámetros predeterminados se definen asignando un valor al parámetro en la declaración de la función. Por ejemplo:</p>
+        <pre><code>function saludar(nombre: string, saludo: string = "Hola"): string {
+    return `${saludo}, ${nombre}!`;
+}</code></pre>
+        <p>En este ejemplo, el parámetro <code>saludo</code> tiene un valor predeterminado de "Hola". Si no se proporciona un saludo al llamar a la función, se utilizará este valor predeterminado.</p>
+        <h2 id="mejores-practicas">¿Cuáles son algunas mejores prácticas para escribir código limpio y mantenible en TypeScript?</h2>
+        <p>Algunas mejores prácticas para escribir código limpio y mantenible en TypeScript incluyen:</p>
+        <ul>
+            <li><strong>Usar tipos explícitos:</strong> Especificar los tipos de variables, parámetros y valores de retorno para mejorar la legibilidad y detectar errores de tipo.</li>
+            <li><strong>Organizar el código en módulos:</strong> Dividir el código en módulos para mejorar la organización y facilitar la reutilización.</li>
+            <li><strong>Utilizar interfaces y tipos alias:</strong> Definir interfaces y tipos alias para describir estructuras de datos complejas y mejorar la claridad del código.</li>
+            <li><strong>Evitar el uso de any:</strong> Evitar el uso del tipo <code>any</code>, ya que puede ocultar errores de tipo y dificultar el mantenimiento del código.</li>
+            <li><strong>Escribir pruebas unitarias:</strong> Escribir pruebas unitarias para asegurar que el código funcione correctamente y facilitar la detección de errores.</li>
+            <li><strong>Seguir convenciones de codificación:</strong> Adoptar y seguir convenciones de codificación para mantener un estilo consistente en todo el proyecto.</li>
+            <li><strong>Documentar el código:</strong> Agregar comentarios y documentación para explicar la lógica y el propósito del código, lo que facilita su comprensión y mantenimiento.</li>
+        </ul>
+</section>
+        </main>
+    </div>
+</body>
+</html>
